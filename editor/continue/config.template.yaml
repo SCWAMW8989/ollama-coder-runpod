@@ -1,0 +1,30 @@
+# Rendered by scripts/render-continue-config.sh -> out/continue.config.yaml
+# Placeholders: __ENDPOINT_ID__ __RUNPOD_API_KEY__ __CHAT_MODEL__ __AUTOCOMPLETE_MODEL__ __CONTEXT__ __CAPABILITIES__
+name: Runpod Ollama Coder
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Chat (__CHAT_MODEL__)
+    provider: ollama
+    model: __CHAT_MODEL__
+    apiBase: https://__ENDPOINT_ID__.api.runpod.ai
+    requestOptions:
+      headers:
+        Authorization: Bearer __RUNPOD_API_KEY__
+    roles:
+      - chat
+      - edit
+      - apply
+    defaultCompletionOptions:
+      contextLength: __CONTEXT__
+__CAPABILITIES__
+  - name: Autocomplete (__AUTOCOMPLETE_MODEL__)
+    provider: ollama
+    model: __AUTOCOMPLETE_MODEL__
+    apiBase: https://__ENDPOINT_ID__.api.runpod.ai
+    requestOptions:
+      headers:
+        Authorization: Bearer __RUNPOD_API_KEY__
+    roles:
+      - autocomplete
