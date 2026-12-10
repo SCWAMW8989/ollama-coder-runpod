@@ -1,0 +1,4 @@
+- `handler.py` signature and the `{"input": {...}}` job schema, no wrapper refactors
+- Cold-start budget, `idle_timeout: `, max workers: 1 — state the numbers, forbid changes
+- Model source: pull from the RunPod cache / HF, never re-download at boot
+- No new dependencies without asking; no `requirements.txt` reorganization
